@@ -13,6 +13,7 @@
 - [ ] A way to filter and moderate spam / unhelpful comments
 - [ ] A document of rights, that ensures the mutual respect of all persons involved
 - [ ] Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)
+- [ ] Avoiding Plagiarism - The Moral Scholar (A guide)
 
 ## Goals and Objectives for the Publications
 - [ ] Many output formats for appealing to a wider audience (PDF, HTML both Single and Chunked, EPUB/Mobi and possibly DocBook XML for machines.)
