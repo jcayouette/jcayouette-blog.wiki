@@ -38,10 +38,11 @@
 - [ ] Implement commenting system    
 - [ ] A document of rights, that ensures the mutual respect of all persons involved
 - [ ] Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)   
-- [ ] Avoiding Plagiarism - The Moral Scholar by Jcayouette     
-- [ ] Citing Your Sources - The Moral Scholar by Jcayouette    
-- [ ] Debate with Respect - The Moral Scholar by Jcayouette    
-- [ ] The Right of Free Speech within a Moral Framework    
+- [ ] Avoiding Plagiarism - The Moral Scholar - Jcayouette     
+- [ ] Citing Your Sources - The Moral Scholar - Jcayouette    
+- [ ] Debate with Respect - The Moral Scholar - Jcayouette    
+- [ ] The Right of Free Speech within a Moral Framework  
+- [ ] Avoiding Logical Fallacies - The Moral Scholar - Jcayouette  
 
   
 ## Design Implications and Publications Strategy
