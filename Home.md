@@ -5,6 +5,11 @@ Browse topics from the sidebar to the right.
 
 ## Quicklinks
 
+#### Publishing Outputs (Automation of these processes are a future goal)
+[Publishing HTML Docs](publishing-html-docs)
+[Publishing PDF Docs](publishing-pdf-docs)           
+[Publishing EPUB/Mobi Docs](Publishing-API-Documentation-Online)     
+
 ### Blog Information Architechture (IA) Review (IN_PROGRESS)
 
 - [Information Plan](blog-IA-Review---Information-Plan)
