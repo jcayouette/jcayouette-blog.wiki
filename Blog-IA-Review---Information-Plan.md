@@ -10,7 +10,7 @@
 - [ ] Contributable to by the community
 - [ ] Based on Github PR/issues system for revision and correction
 - [ ] Should provide context-based search as well as analytics data to help aid in the decision-making priorities for written topics
-- [ ] A way to filter and moderate spam / unhelpful comments
+
 
 ## Goals and Objectives for the Publications
 - [ ] Many output formats for appealing to a wider audience (PDF, HTML both Single and Chunked, EPUB/Mobi and possibly DocBook XML for machines.)
@@ -33,8 +33,9 @@
 - [ ] Implement context-based search via Algolia (Containers in page for displaying real-time search results from Algolia DB)
 - [ ] Test context-based search system - finalize topic weights
 - [ ] Create a few categories and tags (Think this topic though, changing it can affect analytics)
-- [ ] Research commenting system
-- [ ] Implement commenting system
+- [ ] Research commenting system    
+- [ ] A way to filter and moderate spam / unhelpful comments    
+- [ ] Implement commenting system    
 - [ ] A document of rights, that ensures the mutual respect of all persons involved
 - [ ] Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)   
 - [ ] Avoiding Plagiarism - The Moral Scholar     
