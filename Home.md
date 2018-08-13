@@ -12,7 +12,7 @@ Browse topics from the sidebar to the right.
 [Production](blog-IA-Review---Production)    
 [Evaluation](blog-IA-Review---Evaluation)    
 
-#### Publishing Outputs (Automation of these processes are a future goal)    
+### Publishing Outputs (Automation of these processes are a future goal)    
 [Publishing HTML Docs](publishing-html-docs)    
 [Publishing PDF Docs](publishing-pdf-docs)             
 [Publishing EPUB/Mobi Docs](Publishing-API-Documentation-Online)        
