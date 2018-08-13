@@ -11,10 +11,6 @@
 - [ ] Based on Github PR/issues system for revision and correction
 - [ ] Should provide context-based search as well as analytics data to help aid in the decision-making priorities for written topics
 - [ ] A way to filter and moderate spam / unhelpful comments
-- [ ] A document of rights, that ensures the mutual respect of all persons involved
-- [ ] Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)
-- [ ] Avoiding Plagiarism - The Moral Scholar (A guide)
-- [ ] Citing Your Sources - The Moral Scholar (A Guide)
 
 ## Goals and Objectives for the Publications
 - [ ] Many output formats for appealing to a wider audience (PDF, HTML both Single and Chunked, EPUB/Mobi and possibly DocBook XML for machines.)
@@ -39,6 +35,13 @@
 - [ ] Create a few categories and tags (Think this topic though, changing it can affect analytics)
 - [ ] Research commenting system
 - [ ] Implement commenting system
+- [ ] A document of rights, that ensures the mutual respect of all persons involved
+- [ ] Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)   
+- [ ] Avoiding Plagiarism - The Moral Scholar     
+- [ ] Citing Your Sources - The Moral Scholar    
+- [ ] Debate with Respect - The Moral Scholar    
+- [ ] The Right of Free Speech within a Moral Framework    
+
   
 ## Design Implications and Publications Strategy
 - [ ] Combination of Github Pages and Jekyll + the asciidoctor-plugin
