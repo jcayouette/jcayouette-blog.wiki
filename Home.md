@@ -20,3 +20,5 @@ Browse topics from the sidebar to the right.
 - [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)
 
 ### YAML, Jekyll, TravisCI and Algolia Guides
+
+- [Official YAML Guides](http://yaml.org/)
