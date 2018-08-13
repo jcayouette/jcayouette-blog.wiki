@@ -24,7 +24,7 @@
 ## High-Level Task Analysis    
 - [X] ~~Setup Github Repository master and GH-pages branches~~    
 - [X] ~~Prepare Readme and Wiki~~  
-- [ ] Create Initial Jekyll build and framework
+- [X] Create Initial Jekyll build and framework
 - [ ] Shape the basic(following the KISS principle) Jekyll page theme and YAML data structures
 - [ ] Build logic for PR contribution system/GitHub via Editme link
 - [ ] Document build steps for various outputs, the steps needed and tools required (asciidoctor, daps, Ruby, etc.)
