@@ -23,16 +23,17 @@
 - [ ] [Every Page is Page One](https://everypageispageone.com/)    
 
 ## High-Level Task Analysis    
-- [X] ~~Setup Github Repository master and gh-pages branches~~    
+- [X] ~~Setup Github Repository master and GH-pages branches~~    
 - [X] ~~Prepare Readme and Wiki~~  
 - [ ] Create Initial Jekyll build and framework
 - [ ] Shape the basic(following the KISS principle) Jekyll page theme and YAML data structures
-- [ ] Build logic for PR contribution system/github via Editme link
+- [ ] Build logic for PR contribution system/GitHub via Editme link
 - [ ] Document build steps for various outputs, the steps needed and tools required (asciidoctor, daps, Ruby, etc.)
 - [ ] Plan TravisCI integration, build scripts and automation
 - [ ] Prepare several test posts
-- [ ] Implement context-based search via Algolia (Containers in page for displaying real-time search results from algolia DB)
+- [ ] Implement context-based search via Algolia (Containers in page for displaying real-time search results from Algolia DB)
 - [ ] Test context-based search system - finalize topic weights
+- [ ] Create a few categories and tags (Think this topic though, changing it can affect analytics)
 - [ ] Research commenting system
 - [ ] Implement commenting system
   
