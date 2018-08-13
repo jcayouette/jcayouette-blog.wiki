@@ -5,6 +5,7 @@
 ## Goals and Objectives of the Development Project
 - [ ] Build a blog/knowledge and discussion portal which meets a modern tech stack criteria 
 - [ ] Topic-based
+- [ ] Easy to comprehend, accessible, and logically structured WebUI
 - [ ] Categories and tags
 - [ ] Contributable to by the community
 - [ ] Based on Github PR/issues system for revision and correction
