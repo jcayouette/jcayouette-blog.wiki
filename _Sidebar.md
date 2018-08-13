@@ -1,8 +1,6 @@
 [Home](home)
 
-**Doc Process**
-
-**Information Architechture (IA) Review**    
+**Documentation Process** 
 [Information Plan](blog-IA-Review---Information-Plan)    
 [Content Specification](blog-IA-Review---Content-Specification)    
 [Implementation](blog-IA-Review---Implementation)    
