@@ -18,3 +18,5 @@ Browse topics from the sidebar to the right.
 - [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
 - [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
 - [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)
+
+#### YAML, Jekyll, TravisCI and Algolia Guides
