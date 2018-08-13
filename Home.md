@@ -5,7 +5,7 @@ Browse topics from the sidebar to the right.
 
 ### Quicklinks  
 
-#### Blog IA Review
+#### Blog Information Architechture (IA) Review
 
 - [Information Plan](blog-IA-Review---Information-Plan)
 - [Content Specification](blog-IA-Review---Content-Specification)
