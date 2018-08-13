@@ -13,7 +13,7 @@ Browse topics from the sidebar to the right.
 - [Production](blog-IA-Review---Production)
 - [Evaluation](blog-IA-Review---Evaluation)
 
-#### Asciidoc Help
+#### Asciidoc Contribution Guides
 - [Getting Started with Asciidoc (SUSE Syntax and Best practice for Contributors)](https://github.com/SUSE/doc-susemanager/wiki/Asciidoc-getting-started)
 - [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
 - [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
