@@ -50,8 +50,10 @@
 - [ ] Continuous Integration via TravisCI on PR acceptance - Includes fresh builds of documents as PDF, HTML or Epub/Mobi
 - [ ] Implement Algolia search, docsearch.js and indexing
 - [ ] Implement a commenting system
+- [ ] Prepare an ethics/morality system for contributors to respect and adhere too.
 
 ## Preliminary Media Selection
+- [ ] The first article will be entitled "The Tyranny of Tolerance" This is an excellent starting point for engagement.
 
 # Project Plan
 
