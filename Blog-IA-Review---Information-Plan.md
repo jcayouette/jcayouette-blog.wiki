@@ -63,6 +63,7 @@
 - [ ] Time
 
 ## Milestone Schedule
+- [ ] Currently as time permits with family / work
 
 ## Roles of Responsibilities of Team Members
 - [ ] Currently only me :) Everything
