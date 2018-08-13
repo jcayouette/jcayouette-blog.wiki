@@ -7,6 +7,9 @@
 ## Goals and Objectives for the Publications
 
 ## Preliminary User Profile
+- Everyone layman and scholars alike.
+- No knowledge is assumed, and an attempt is made to provide background information on each subject
+- [Every Page is Page One](https://everypageispageone.com/)
 
 ## High-Level Task Analysis
 
