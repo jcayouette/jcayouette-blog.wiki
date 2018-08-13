@@ -3,44 +3,44 @@
 > The Information Plan ... is the primary document you will use to plan how to manage the publications project, providing the basis for your preliminary estimates of the schedule and budget needed to complete the project.
 
 ## Goals and Objectives of the Development Project
-- []Build a blog/knowledge and discussion portal which meets a modern tech stack criteria 
-- []Topic-based
-- []Categories and tags
-- []Contributable to by the community
-- []Based on Github PR/issues system for revision and correction
-- []Should provide context-based search as well as analytics data to help aid in the decision-making priorities for written topics
-- []A way to filter and moderate spam / unhelpful comments
-- []A document of rights, that ensures the mutual respect of all persons involved
-- []Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)
+- [] Build a blog/knowledge and discussion portal which meets a modern tech stack criteria 
+- [] Topic-based
+- [] Categories and tags
+- [] Contributable to by the community
+- [] Based on Github PR/issues system for revision and correction
+- [] Should provide context-based search as well as analytics data to help aid in the decision-making priorities for written topics
+- [] A way to filter and moderate spam / unhelpful comments
+- [] A document of rights, that ensures the mutual respect of all persons involved
+- [] Contributors agree when using the site to adhere to these rules of mutual respect. If at any time a contributor breaks the rules there will be a consequence (To be decided at a later time)
 
 ## Goals and Objectives for the Publications
-- []Many output formats for appealing to a wider audience (PDF, HTML both Single and Chunked, EPUB/Mobi and possibly DocBook XML for machines.)
-- []Continuous Integration via TravisCI (Various formats are built and updated automatically after new PR's have been merged)
+- [] Many output formats for appealing to a wider audience (PDF, HTML both Single and Chunked, EPUB/Mobi and possibly DocBook XML for machines.)
+- [] Continuous Integration via TravisCI (Various formats are built and updated automatically after new PR's have been merged)
 
 ## Preliminary User Profile    
-- []Everyone layman and scholar alike.    
-- []No knowledge is assumed, and an attempt is made to provide background information on each subject    
-- [][Every Page is Page One](https://everypageispageone.com/)    
+- [] Everyone layman and scholar alike.    
+- [] No knowledge is assumed, and an attempt is made to provide background information on each subject    
+- [] [Every Page is Page One](https://everypageispageone.com/)    
 
 ## High-Level Task Analysis    
-- [X]~~Setup Github Repository master and gh-pages branches~~    
-- [X]~~Prepare Readme and Wiki~~  
-- []Create Initial Jekyll build and framework
-- []Shape the basic(following the KISS principle) Jekyll page theme and YAML data structures
-- []Build logic for PR contribution system/github via Editme link
-- []Document build steps for various outputs, the steps needed and tools required (asciidoctor, daps, Ruby, etc.)
-- []Plan TravisCI integration, build scripts and automation
-- []Prepare several test posts
-- []Implement context-based search via Algolia (Containers in page for displaying real-time search results from algolia DB)
-- []Test context-based search system - finalize topic weights
-- []Research commenting system
-- []Implement commenting system
+- [X] ~~Setup Github Repository master and gh-pages branches~~    
+- [X] ~~Prepare Readme and Wiki~~  
+- [] Create Initial Jekyll build and framework
+- [] Shape the basic(following the KISS principle) Jekyll page theme and YAML data structures
+- [] Build logic for PR contribution system/github via Editme link
+- [] Document build steps for various outputs, the steps needed and tools required (asciidoctor, daps, Ruby, etc.)
+- [] Plan TravisCI integration, build scripts and automation
+- [] Prepare several test posts
+- [] Implement context-based search via Algolia (Containers in page for displaying real-time search results from algolia DB)
+- [] Test context-based search system - finalize topic weights
+- [] Research commenting system
+- [] Implement commenting system
   
 ## Design Implications and Publications Strategy
-- []Combination of Github Pages and Jekyll + the asciidoctor-plugin
-- []Continuous Integration via TravisCI on PR acceptance - Includes fresh builds of documents as PDF, HTML or Epub/Mobi
-- []Implement Algolia search, docsearch.js and indexing
-- []Implement a commenting system
+- [] Combination of Github Pages and Jekyll + the asciidoctor-plugin
+- [] Continuous Integration via TravisCI on PR acceptance - Includes fresh builds of documents as PDF, HTML or Epub/Mobi
+- [] Implement Algolia search, docsearch.js and indexing
+- [] Implement a commenting system
 
 ## Preliminary Media Selection
 
