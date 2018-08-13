@@ -1,11 +1,12 @@
-### Introduction
+= Introduction
+:toc:
+
 Welcome to the jcayouette-blog wiki!
- 
 Browse topics from the sidebar to the right.
 
-### Quicklinks  
+== Quicklinks  
 
-#### Blog Information Architechture (IA) Review
+=== Blog Information Architechture (IA) Review
 
 - [Information Plan](blog-IA-Review---Information-Plan)
 - [Content Specification](blog-IA-Review---Content-Specification)
@@ -13,10 +14,10 @@ Browse topics from the sidebar to the right.
 - [Production](blog-IA-Review---Production)
 - [Evaluation](blog-IA-Review---Evaluation)
 
-#### Asciidoc Contribution Guides
+=== Asciidoc Contribution Guides
 - [Getting Started with Asciidoc](https://github.com/SUSE/doc-susemanager/wiki/Asciidoc-getting-started)
 - [Official Asciidoctor Quick Syntax Reference](https://asciidoctor.org/docs/asciidoc-syntax-quick-reference)
 - [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)
 - [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)
 
-#### YAML, Jekyll, TravisCI and Algolia Guides
+=== YAML, Jekyll, TravisCI and Algolia Guides
