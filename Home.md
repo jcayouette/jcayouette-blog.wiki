@@ -1,5 +1,4 @@
 # Introduction
-:toc:
 
 Welcome to the jcayouette-blog wiki!
 Browse topics from the sidebar to the right.
