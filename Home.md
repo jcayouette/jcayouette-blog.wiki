@@ -23,7 +23,7 @@ Browse topics from the sidebar to the right.
 [Official Asciidoctor Writer's Guide](https://asciidoctor.org/docs/asciidoc-writers-guide/)    
 [Official Asciidoctor User's Manual](https://asciidoctor.org/docs/user-manual/)    
 
-### YAML, Jekyll, TravisCI and Algolia Guides
+### Blog Technical Stack Guides
 
 [Official YAML Documentation](http://yaml.org/)    
 [Official Jekyll Documentation](https://jekyllrb.com/)    
