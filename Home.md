@@ -7,11 +7,11 @@ Browse topics from the sidebar to the right.
 
 ### Blog Information Architechture (IA) Review (IN_PROGRESS)
 
-[Information Plan](blog-IA-Review---Information-Plan)
-[Content Specification](blog-IA-Review---Content-Specification)
-[Implementation](blog-IA-Review---Implementation)
-[Production](blog-IA-Review---Production)
-[Evaluation](blog-IA-Review---Evaluation)
+[Information Plan](blog-IA-Review---Information-Plan)    
+[Content Specification](blog-IA-Review---Content-Specification)    
+[Implementation](blog-IA-Review---Implementation)    
+[Production](blog-IA-Review---Production)    
+[Evaluation](blog-IA-Review---Evaluation)    
 
 #### Publishing Outputs (Automation of these processes are a future goal)    
 [Publishing HTML Docs](publishing-html-docs)    
