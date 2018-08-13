@@ -21,4 +21,6 @@ Browse topics from the sidebar to the right.
 
 ### YAML, Jekyll, TravisCI and Algolia Guides
 
-- [Official YAML Guides](http://yaml.org/)
+- [Official YAML Documentation](http://yaml.org/)
+- [Official Jekyll Documentation](https://jekyllrb.com/)
+- [Official TravisCI Documentation](https://docs.travis-ci.com/user/getting-started/)
